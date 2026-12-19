@@ -692,20 +692,57 @@ def shot_stack(seconds, params):
     core.anchor("Top", tops[-1])
 
 
+def red_line(a, b, keys, colour="#6E0000"):
+    """Solid red line from a to b; keys = [(t, thickness_m), ...] so it stays
+    readable from far away and thin up close."""
+    d = b - a
+    bpy.ops.mesh.primitive_cube_add(size=1)
+    ln = bpy.context.active_object
+    ln.name = "RedLine"
+    ln.data.transform(__import__("mathutils").Matrix.Translation((0.5, 0, 0)))
+    ln.location = a
+    ln.rotation_euler = (0, 0, math.atan2(d.y, d.x))
+    m = material("Red", colour, rough=0.7)
+    ln.data.materials.append(m)
+    ln.visible_shadow = False
+    for t_, th in keys:
+        ln.scale = (d.length, th, th)
+        ln.keyframe_insert("scale", frame=sec(t_))
+    return ln
+
+
 def shot_short(seconds):
+    """95 statues: a red line at summit height runs from Everest's peak to the
+    tower. Wide side view first, then the camera flies along the line to the
+    torch and shows the gap."""
     everest_world()
     tops = build_stack(95, None)
-    summit_line(0.2, 1.0, thick=1.2)
     top = tops[-1]
     gap = SUMMIT - top.z  # ~15 m
-    measure_bar("Gap", top + Vector((25, 0, 0)), gap, 1.4, 2.2, width=1.5, colour="#FF4A3D")
-    core.anchor("Gap", top + Vector((25, 0, gap + 10)))
+    a = Vector((0, 0, SUMMIT))
+    b = Vector((top.x, top.y, SUMMIT)) - TO_PEAK * 400
+    # grows out from the summit towards the tower
+    ln = red_line(a, b, [(0.0, 110), (1.8, 110), (3.4, 2.6)])
+    full = ln.scale.x
+    ln.scale.x = 0.001
+    ln.keyframe_insert("scale", frame=1)
+    ln.scale = (full, 110, 110)
+    ln.keyframe_insert("scale", frame=sec(1.1))
+    # red gap marker between the torch and the line
+    measure_bar("Gap", top + SIDE * 6, gap, 3.4, 3.9, width=2.0, colour="#FF0000")
+    core.anchor("Gap", top + SIDE * 6 + Vector((0, 0, gap * 0.5)))
+    core.anchor("Summit", a)
     core.anchor("Torch", top)
-    s = STACK_AT
-    cam_path([
-        (0.0, top - TO_PEAK * 700 + SIDE * 260 + Vector((0, 0, 30)), top + Vector((0, 0, -10))),
-        (seconds, top - TO_PEAK * 300 + SIDE * 110 + Vector((0, 0, 12)), top + Vector((0, 0, 4))),
-    ], lens=40)
+    mid = (a * 0.6 + Vector((top.x, top.y, SUMMIT)) * 0.4)
+    far = mid - SIDE * 15000 + Vector((0, 0, 3200))
+    near = top - SIDE * 230 - TO_PEAK * 40 + Vector((0, 0, -4))
+    cam, _ = cam_path([
+        (0.0, far, mid),
+        (1.7, far - TO_PEAK * 1500 - Vector((0, 0, 800)), mid - TO_PEAK * 2500),
+        (3.4, near, top + Vector((0, 0, 6))),
+        (seconds, near + SIDE * 40, top + Vector((0, 0, 7))),
+    ], lens=20)
+    lens_key(cam, [(1.7, 20), (3.4, 32)])
 
 
 def shot_final(seconds):
