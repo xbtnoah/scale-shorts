@@ -332,7 +332,7 @@
   {
    "id": "s2",
    "template": "liberty_everest",
-   "seconds": 3.5,
+   "seconds": 5.0,
    "params": {
     "shot": "short"
    },
@@ -344,8 +344,26 @@
    },
    "callouts": [
     {
+     "text": "SUMMIT",
+     "from": 0.6,
+     "to": 2.4,
+     "anchor": "Summit",
+     "y": 0.2,
+     "size": 72,
+     "count": false
+    },
+    {
+     "text": "95 STATUES",
+     "from": 1.0,
+     "to": 2.4,
+     "anchor": "Torch",
+     "y": 0.32,
+     "size": 60,
+     "count": false
+    },
+    {
      "text": "15 M SHORT",
-     "from": 1.4,
+     "from": 3.6,
      "anchor": "Gap",
      "y": 0.3,
      "color": "red",
@@ -355,9 +373,17 @@
    ],
    "captions": [
     {
+     "text": "Line it up with the summit...",
+     "from": 0.2,
+     "to": 3.3,
+     "hl": [
+      "summit"
+     ]
+    },
+    {
      "text": "95 statues... and still short!",
-     "from": 0.3,
-     "to": 3.5,
+     "from": 3.4,
+     "to": 5.0,
      "hl": [
       "short"
      ]
