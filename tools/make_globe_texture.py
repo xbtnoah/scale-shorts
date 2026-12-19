@@ -31,6 +31,28 @@ def rings(geom):
     return []
 
 
+_ZIP = None
+
+
+def load_flag(code):
+    """Flag PNG from assets/geo/flags/<code>.png or assets/geo/flags.zip."""
+    global _ZIP
+    p = os.path.join(GEO, "flags", f"{code}.png")
+    if os.path.exists(p):
+        return Image.open(p).convert("RGBA")
+    zp = os.path.join(GEO, "flags.zip")
+    if os.path.exists(zp):
+        import io
+        import zipfile
+        if _ZIP is None:
+            _ZIP = zipfile.ZipFile(zp)
+        try:
+            return Image.open(io.BytesIO(_ZIP.read(f"{code}.png"))).convert("RGBA")
+        except KeyError:
+            return None
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--flags", default="all")
@@ -106,15 +128,14 @@ def main():
     for f, code in todo:
         if not code:
             continue
-        fp = os.path.join(GEO, "flags", f"{code}.png")
-        if not os.path.exists(fp):
+        flag = load_flag(code)
+        if flag is None:
             continue
         polys = rings(f["geometry"])
         main_poly = max(polys, key=lambda p: len(p[0]))
         pts = [px(*p) for p in unwrap(main_poly[0])]
         xs, ys = zip(*pts)
         x0, x1, y0, y1 = int(min(xs)), int(max(xs)) + 1, int(min(ys)), int(max(ys)) + 1
-        flag = Image.open(fp).convert("RGBA")
         fl = flag.resize((max(1, x1 - x0), max(1, y1 - y0)), Image.LANCZOS)
         avg = tuple(int(v) for v in np.asarray(flag.convert("RGB")).reshape(-1, 3).mean(0))
         # work in a local window around the country (fast), with wrap copies
