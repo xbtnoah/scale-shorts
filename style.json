@@ -1,0 +1,60 @@
+{
+  "_comment": "One place for the look. Change the accent to make the style your own.",
+  "colors": {
+    "ink": "#0F1B2D",
+    "panel": "#13233A",
+    "accent": "#2EC4B6",
+    "accent2": "#FFB020",
+    "white": "#F5F7FA",
+    "steel": "#9AA4B1",
+    "dark": "#1C1F24",
+    "copper": "#C8743C",
+    "sand": "#D9C49A",
+    "sand_dark": "#B89F70",
+    "water": "#2E8BC0",
+    "ocean": "#0B2A4A",
+    "land": "#2F5D46",
+    "night": "#050B16",
+    "pcb": "#1E6B4A",
+    "chip": "#22262B",
+    "sky_top": "#8EC5EA",
+    "sky_bottom": "#E8F1F8",
+    "ground": "#E6E9EE",
+    "fiber1": "#FF4D4D",
+    "fiber2": "#FFB020",
+    "fiber3": "#4CD964",
+    "fiber4": "#3BA3FF",
+    "fiber5": "#B36BFF",
+    "fiber6": "#FF7AC6",
+    "cap": "#FF8A1F",
+    "industrial_blue": "#2F5FA8",
+    "safety_yellow": "#F2C230",
+    "wood": "#9B6A43",
+    "wall": "#E9E2D6",
+    "floor": "#B98B5E",
+    "grass": "#5FAF4A",
+    "soil": "#7A5536",
+    "wave": "#CFEFFF"
+  },
+  "label": {
+    "font": "assets/fonts/Inter-Bold.otf",
+    "size": 40,
+    "bg": "#13233A",
+    "fg": "#F5F7FA",
+    "underline": "#2EC4B6"
+  },
+  "stat": {
+    "font": "assets/fonts/Inter-ExtraBold.otf",
+    "big": 96,
+    "small": 36,
+    "bg": "#13233A",
+    "fg": "#F5F7FA",
+    "accent": "#2EC4B6"
+  },
+  "title": {
+    "font": "assets/fonts/Inter-ExtraBold.otf",
+    "size": 74,
+    "fg": "#F5F7FA",
+    "stroke": "#0F1B2D"
+  }
+}
