@@ -1,0 +1,411 @@
+{
+ "title": "How many Statues of Liberty to reach the top of Everest?",
+ "format": "shorts",
+ "fps": 24,
+ "sources": [
+  "Statue of Liberty ground to torch 305 ft 1 in (92.99 m): National Park Service, https://www.nps.gov/stli/learn/statue-of-liberty-facts.htm",
+  "Everest 8,848.86 m, joint China-Nepal survey 2020: AP / Al Jazeera, https://www.aljazeera.com/news/2020/12/8/mt-everest-nepal-china-announce-revised-height-at-8848-metres",
+  "Statue 3D scan: 'Statue Of Liberty Bronze Model' by jerryfisher, CC BY 4.0, https://sketchfab.com/3d-models/statue-of-liberty-bronze-model-5b9aa58d51624f01b9009b52379bf18a",
+  "Burj Khalifa 828 m: https://www.burjkhalifa.ae/en/the-tower/facts-figures/",
+  "Mont Blanc ~4,806 m (remeasured every two years)"
+ ],
+ "shots": [
+  {
+   "id": "g1",
+   "template": "liberty_everest",
+   "seconds": 4.0,
+   "params": {
+    "shot": "globe_in"
+   },
+   "captions": [
+    {
+     "text": "How many Statues of Liberty",
+     "from": 0,
+     "to": 1.9,
+     "hl": [
+      "statues",
+      "liberty"
+     ]
+    },
+    {
+     "text": "to reach the top of Everest?",
+     "from": 1.9,
+     "to": 4.0,
+     "hl": [
+      "everest"
+     ]
+    }
+   ],
+   "callouts": [
+    {
+     "text": "NEW YORK",
+     "from": 1.7,
+     "anchor": "NYC",
+     "size": 80,
+     "y": 0.24
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "template": "liberty_everest",
+   "seconds": 4.5,
+   "params": {
+    "shot": "nyc"
+   },
+   "captions": [
+    {
+     "text": "This is the Statue of Liberty.",
+     "from": 0.1,
+     "to": 1.9,
+     "hl": [
+      "liberty"
+     ]
+    },
+    {
+     "text": "Ground to torch:",
+     "from": 1.9,
+     "to": 4.5,
+     "hl": []
+    }
+   ],
+   "callouts": [
+    {
+     "text": "93 M",
+     "from": 2.4,
+     "anchor": "RulerTop",
+     "y": 0.2,
+     "sub": "305 FEET"
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "template": "liberty_everest",
+   "seconds": 5.0,
+   "params": {
+    "shot": "globe_fly"
+   },
+   "captions": [
+    {
+     "text": "Now let's fly her to Everest.",
+     "from": 0.2,
+     "to": 2.4,
+     "hl": [
+      "everest"
+     ]
+    },
+    {
+     "text": "12,000 km away...",
+     "from": 2.4,
+     "to": 5.0,
+     "hl": []
+    }
+   ],
+   "callouts": [
+    {
+     "text": "EVEREST",
+     "from": 3.3,
+     "anchor": "EVEREST",
+     "size": 84,
+     "y": 0.2,
+     "sub": "NEPAL / CHINA"
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "template": "liberty_everest",
+   "seconds": 4.5,
+   "params": {
+    "shot": "everest"
+   },
+   "captions": [
+    {
+     "text": "The highest point on Earth.",
+     "from": 0.1,
+     "to": 2.9,
+     "hl": [
+      "highest"
+     ]
+    },
+    {
+     "text": "Sea level to summit:",
+     "from": 2.9,
+     "to": 4.5,
+     "hl": []
+    }
+   ],
+   "callouts": [
+    {
+     "text": "8,849 M",
+     "from": 3.1,
+     "anchor": "RulerTop",
+     "y": 0.2,
+     "sub": "29,032 FEET"
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "template": "liberty_everest",
+   "seconds": 3.0,
+   "params": {
+    "shot": "teleport"
+   },
+   "flash": [
+    0.3
+   ],
+   "captions": [
+    {
+     "text": "Next to it, she's tiny.",
+     "from": 0.9,
+     "to": 3.0,
+     "hl": [
+      "tiny"
+     ]
+    }
+   ],
+   "counter": {
+    "from": 0.5,
+    "times": [],
+    "start": 1,
+    "label": "STATUE"
+   },
+   "callouts": [
+    {
+     "text": "93 M",
+     "from": 1.4,
+     "anchor": "Statue",
+     "y": 0.3,
+     "size": 90,
+     "count": false
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "template": "liberty_everest",
+   "seconds": 12.0,
+   "params": {
+    "shot": "stack",
+    "upto": 95
+   },
+   "counter": {
+    "from": 0,
+    "times": [
+     1.207,
+     1.772,
+     2.297,
+     2.786,
+     3.24,
+     3.662,
+     4.055,
+     4.42,
+     4.76,
+     5.076,
+     5.37,
+     5.643,
+     5.898,
+     6.134,
+     6.354,
+     6.558,
+     6.748,
+     6.925,
+     7.09,
+     7.243,
+     7.385,
+     7.517,
+     7.64,
+     7.755,
+     7.861,
+     7.96,
+     8.052,
+     8.138,
+     8.217,
+     8.291,
+     8.36,
+     8.424,
+     8.484,
+     8.539,
+     8.59,
+     8.638,
+     8.683,
+     8.727,
+     8.771,
+     8.815,
+     8.859,
+     8.904,
+     8.948,
+     8.992,
+     9.036,
+     9.08,
+     9.124,
+     9.169,
+     9.213,
+     9.257,
+     9.301,
+     9.345,
+     9.389,
+     9.434,
+     9.478,
+     9.522,
+     9.566,
+     9.61,
+     9.654,
+     9.699,
+     9.743,
+     9.787,
+     9.831,
+     9.875,
+     9.919,
+     9.963,
+     10.008,
+     10.052,
+     10.096,
+     10.14,
+     10.184,
+     10.228,
+     10.273,
+     10.317,
+     10.361,
+     10.405,
+     10.449,
+     10.493,
+     10.538,
+     10.582,
+     10.626,
+     10.67,
+     10.714,
+     10.758,
+     10.803,
+     10.847,
+     10.891,
+     10.935,
+     10.979,
+     11.023,
+     11.068,
+     11.112,
+     11.156,
+     11.2
+    ],
+    "start": 1,
+    "label": "STATUES"
+   },
+   "captions": [
+    {
+     "text": "So we start stacking.",
+     "from": 0.2,
+     "to": 2.6,
+     "hl": [
+      "stacking"
+     ]
+    },
+    {
+     "text": "Taller than the Burj Khalifa...",
+     "from": 4.42,
+     "to": 6.62,
+     "hl": [
+      "burj",
+      "khalifa"
+     ]
+    },
+    {
+     "text": "Higher than Mont Blanc...",
+     "from": 9.3,
+     "to": 10.6,
+     "hl": [
+      "mont",
+      "blanc"
+     ]
+    },
+    {
+     "text": "Almost there...",
+     "from": 10.6,
+     "to": 12.0,
+     "hl": [
+      "almost"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "template": "liberty_everest",
+   "seconds": 3.5,
+   "params": {
+    "shot": "short"
+   },
+   "counter": {
+    "from": 0,
+    "times": [],
+    "start": 95,
+    "label": "STATUES"
+   },
+   "callouts": [
+    {
+     "text": "15 M SHORT",
+     "from": 1.4,
+     "anchor": "Gap",
+     "y": 0.3,
+     "color": "red",
+     "size": 100,
+     "count": false
+    }
+   ],
+   "captions": [
+    {
+     "text": "95 statues... and still short!",
+     "from": 0.3,
+     "to": 3.5,
+     "hl": [
+      "short"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "template": "liberty_everest",
+   "seconds": 5.0,
+   "params": {
+    "shot": "final"
+   },
+   "flash": [
+    0.9
+   ],
+   "counter": {
+    "from": 0,
+    "times": [
+     0.9
+    ],
+    "start": 95,
+    "label": "STATUES"
+   },
+   "captions": [
+    {
+     "text": "One more...",
+     "from": 0.0,
+     "to": 0.9,
+     "hl": []
+    },
+    {
+     "text": "It takes 96 Statues of Liberty",
+     "from": 1.2,
+     "to": 3.3,
+     "hl": [
+      "96"
+     ]
+    },
+    {
+     "text": "to beat Mount Everest.",
+     "from": 3.3,
+     "to": 5.0,
+     "hl": [
+      "everest"
+     ]
+    }
+   ]
+  }
+ ]
+}
